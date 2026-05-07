@@ -1,0 +1,35 @@
+node_modules
+dist
+coverage
+.env
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Testing / Cache
+.nyc_output
+.eslintcache
+.stylelintcache
+
+# Build outputs
+build/
+out/
